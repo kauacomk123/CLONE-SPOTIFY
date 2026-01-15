@@ -6,7 +6,3 @@ artists.json
 
 # Ignorar arquivos de variáveis de ambiente
 .env
-
-package-lock.json
-
-package.json
