@@ -1,0 +1,8 @@
+# Ignorar as dependências do projeto (que são pesadas)
+node_modules/
+
+# Ignorar o seu arquivo de banco de dados se não quiser que outros vejam
+artists.json
+
+# Ignorar arquivos de variáveis de ambiente
+.env

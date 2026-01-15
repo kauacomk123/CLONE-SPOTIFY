@@ -1,0 +1,379 @@
+/* HEADER */
+
+.main-container{
+    max-width: 80vw;
+/* viewport width" vw, que é a largura da tela,serve para 
+    denominar o espaço que está sendo ocupado,ótimo para respon-
+    sividade. #vh - viewport height  */
+    height: 100vh;
+    margin-left: 320px;
+    margin-right: 56px;
+}
+
+.header__navigation{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+    margin: 10px;
+    border-radius: 8px;
+    background-color: #121212;
+}
+
+.header__navigation .navigation{
+    display: flex;
+    /* display flex, permite que os elementos sejam dispostos em uma linha */
+    justify-content: space-around;
+    align-items: center;
+}
+
+.header__navigation .navigation .arrow-left{
+    margin-right: 1.25rem;
+    /* 1.25rem é igual a +ou- 16px ->"root em" e é uma maneira 
+    de medir o tamanho das coisas,rem é uma maneira de fazer 
+    as coisas na tela crescerem ou encolherem de maneira fácil, 
+    seguindo sempre o tamanho base que foi escolhido*/  
+}
+
+.arrow-left, .arrow-right{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    background: var(--bg-icon);
+    background-color: var(--bg-arrow-color);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+
+}
+
+.header__login{
+    display: flex;
+    align-items: center;
+}
+
+.header__search{
+    display: flex;
+    align-items: center;
+    width: 364px; 
+    height: 48px;
+    margin-left: 8px;
+    background-color: #242424;
+    border-radius: 500px;
+    border: 1px solid transparent;
+}
+
+.header__search img{
+    width: 16px;
+    height: 16px;
+    margin-left: 10px;
+}
+
+.header__search input{
+    background: transparent;
+    border: none;
+    padding: 0 100px 0 12px;
+    color: #fff;
+    text-overflow: ellipsis;
+    /* text-overflow: ellipsis, significa que se o seu texto 
+    for muito longo, ele vai mostrar algumas letras no começo
+     e no meio, mas ao final ele vai aparecer cortado com três 
+     pontinhos: .... #ele só funciona com o overflow em baixo */
+    overflow: hidden;
+    white-space: nowrap;
+    /* white-space: nowrap ->deixa o texto em uma só linha */
+    outline:none
+    /* não marca o fim do imput com uma linha */
+}
+
+.header__search:hover {
+  border: 1px solid #fff;
+}
+
+.header__login .subscribe{
+    color: #a7a7a7;
+    font-size: 16px;
+    font-weight: 700;
+    background-color: transparent;
+    margin-right: 32px;
+}
+
+.subscribe:hover {  
+    color: white; 
+    font-weight: bold;
+    transition: transform 0.3s;
+    transform: scale(1.1);
+}
+
+.header__login .login{
+    width: 100px;
+    height: 48px;
+    color: #000;
+    font-size: 16px;
+    font-weight: 700;
+    border-radius: 40px;
+}
+
+.login:hover {
+    transition: transform 0.3s;
+    transform: scale(1.1);
+     /* Define a transição de movimento */
+} 
+
+/* PLAYLIST */
+
+.playlist-container{
+    height: 67vh;
+    padding-top: 16px;
+    margin: 10px;
+    border-radius: 10px;
+    background-color: #121212;
+    margin-top: -680px;
+    margin-left: 332px;
+    margin-right: 68px;
+;
+}
+
+.playlist-container #result-artist .hidden {
+  height: 80vh;
+}
+
+.playlist{
+    margin: 24px;
+}
+
+.playlist #greeting{
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 48px;
+}
+
+.playlist .session{
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+/* SCROLL */
+.offer__scroll-container {
+  max-height: 43vh;
+  margin: 24px;
+  overflow-y: auto;
+}
+
+.offer__scroll-container::-webkit-scrollbar {
+  width: 1px;
+}
+
+.offer__scroll-container::-webkit-scrollbar-thumb {
+  background-color: transparent;
+}
+/* FIM SCROLL */
+
+.offer__list-item {
+  display: grid;
+  justify-items: center;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-gap: 16px;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  /* CODIGO COM JS CALCULANDO OS CARDS POR COLUNA */
+  display: grid;
+  gap: 16px;
+  grid-gap: 32px;
+  margin: 0 auto;
+}
+
+.cards {
+  position: relative; 
+  width: 220px;
+  height: 200px;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.cards span {
+  padding: 16px;
+  position: absolute;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.cards:hover {
+  box-shadow: 0 0 0 1px #fff;
+}
+
+/* COLOR CARDS */
+.card1 {
+  background: linear-gradient(to top, #ffd60a, #2b9348, #d00000);
+}
+.card2 {
+  background: linear-gradient(to top, #ffffff, #a2d2ff, #4895ef, #03045e);
+}
+.card3 {
+  background: linear-gradient(to top,  #fb5607, #ff006e );
+}
+.card4 {
+  background: linear-gradient(to top,  #d62828, #fcbf49, #8338ec );
+}
+.card5 {
+  background: linear-gradient(to top,  #fb8500, #ffb703, #0466c8 );
+}
+.card6 {
+  background: linear-gradient(to top,  #7209b7, #4cc9f0, #f72585 );
+}
+.card7 {
+  background: linear-gradient(to top,  #e85d04, #bc6c25, #ffb703 );
+}
+.card8 {
+  background: linear-gradient(to top,  #ff9f1c, #7cb518 );
+}
+.card9 {
+  background: linear-gradient(to top,  #c200fb, #ff5400);
+}
+
+.card10 {
+  background: linear-gradient(to top,  #909cc2, #f55c7a);
+}
+.card11 {
+  background: linear-gradient(to top, #04052e, #5a189a, #9d4edd);
+}
+.card12 {
+  background: linear-gradient(to top, #495057, #e7ecef, #0b090a);
+}
+.card13 {
+  background: linear-gradient(to top,  #7f5539, #eaac8b, #9e2a2b);
+}
+.card14 {
+  background: linear-gradient(to top,  #a0c4ff, #ffd6a5);
+}
+.card15 {
+  background: linear-gradient(to top,  #f15bb5, #fee440, #00f5d4);
+}
+/* FIM COLOR CARDS */
+
+.offer__list-item img {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  height: auto;
+  width: 107px;
+  transform: rotate(25deg) translate(18%, -2%);
+}
+
+/* CARD ARTISTA */
+
+.artist {
+  --column-count: 5;
+  --grid-gap: 24px;
+  --min-container-width: 372px;
+}
+
+.hidden {
+  display: none;
+}
+
+.grid-container {
+  grid-gap:24px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  min-width: 767px;
+}
+
+.artist-card {
+  background: #181818;
+  border-radius: 8px;
+  -ms-flex: 1;
+  flex: 1;
+  isolation: isolate;
+  padding: 16px;
+  position: relative;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.artist-card:hover {
+  background-color: #252525;
+}
+
+.card-img {
+  padding-bottom: 100%;
+  position: relative;
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.artist-img {
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  border-radius: 50%;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  min-height: 62px;
+}
+
+.card-text a {
+  display: inline-block;
+  max-width: 100%;
+  vertical-align: middle;
+}
+
+.artist-name {
+  box-sizing: border-box;
+  margin-block: 0px;
+  font-size: 16px;
+  font-weight: 700;
+  padding-block-end: 8px;
+}
+
+.artist-categorie {
+  color: #6a6a6a;
+  font-weight: 400;
+  font-size: 0.875rem;
+}
+
+.play {
+  position: relative;
+}
+
+.play .fa-play {
+  position: absolute;
+  right: 10px;
+  top: 120px;
+  padding: 18px;
+  background-color: #1db954;
+  border-radius: 100%;
+  font-size: 14px;
+  opacity: 0;
+  transition: all ease 0.4s;
+}
+
+.artist-card:hover .play .fa-play {
+  opacity: 1;
+  transform: translateY(-20px);
+}
+
+.play .fa-play:hover {
+  padding: 20px;
+  cursor: pointer;
+}
+
+#result-artist {
+  padding: 20px 40px;
+}
+/* FIM CARD ARTISTA */
